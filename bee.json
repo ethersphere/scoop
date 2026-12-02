@@ -1,19 +1,19 @@
 {
-    "version": "2.8.4-rc1",
+    "version": "2.8.4-rc2",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/ethersphere/bee/releases/download/v2.8.4-rc1/bee-windows-386.zip",
+            "url": "https://github.com/ethersphere/bee/releases/download/v2.8.4-rc2/bee-windows-386.zip",
             "bin": [
                 "bee.exe"
             ],
-            "hash": "bef8ede73459525731a7187f392bdab1f59f2e45f379a2661624e5cc5c66c7bb"
+            "hash": "77c8347997301082a9431e7fce56a05b7c996b602e550cbaca07216a915aab8a"
         },
         "64bit": {
-            "url": "https://github.com/ethersphere/bee/releases/download/v2.8.4-rc1/bee-windows-amd64.zip",
+            "url": "https://github.com/ethersphere/bee/releases/download/v2.8.4-rc2/bee-windows-amd64.zip",
             "bin": [
                 "bee.exe"
             ],
-            "hash": "0b42c834aa383e89d1dc121af69b577dc394d91d20172c487ce245197a383734"
+            "hash": "366d784820df01326429d3b97b24bffee5115036eb73244bcf0d342772e57171"
         }
     },
     "homepage": "https://github.com/ethersphere/bee",
